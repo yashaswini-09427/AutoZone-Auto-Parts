@@ -105,11 +105,15 @@ This project is developed as part of the **Data Alcott Systems Free Web Developm
 
 **Company:** Data Alcott Systems
 
-## 👩‍💻 Developed By
+## 🌐 Live Demo
 
-**Yashaswini K K**
+Explore the live AutoZone website here:
 
-BCA Student | Frontend Web Development
+👉 [Click Here to Visit AutoZone – Live Website](https://yashaswini-09427.github.io/AutoZone-Auto-Parts/)
+
+## 💻 GitHub Repository
+
+[View Source Code on GitHub](https://github.com/yashaswini-09427/AutoZone-Auto-Parts)
 
 ---
 
