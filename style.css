@@ -1,0 +1,68 @@
+/* ===== Theme ===== */
+:root{--navy:#1A3C5E;--red:#E63946;--line:#dbe2ea;--soft:#f3f6f9}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:#1d2b39;font:16px/1.55 Barlow,Arial,sans-serif}
+h1,h2,h3{font-family:'Barlow Condensed','Arial Narrow',sans-serif;color:var(--navy);line-height:1.1;margin:.6em 0 .4em}
+h1{font-size:clamp(2rem,6vw,3.6rem)} h2{font-size:1.9rem}
+a{color:var(--navy)} img{max-width:100%;height:auto;display:block}
+.wrap{width:min(1180px,100% - 2rem);margin-inline:auto}
+main{min-height:65vh;padding:1rem 0 3rem}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+
+/* ===== Header and footer ===== */
+header{background:var(--navy);border-bottom:4px solid var(--red);position:sticky;top:0;z-index:5}
+.bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{display:flex;gap:.5rem;align-items:center;color:#fff;font:700 1.7rem 'Barlow Condensed',sans-serif;text-decoration:none}
+#searchForm{display:flex;flex:1;gap:.4rem;min-width:0}
+#searchForm input{flex:1;min-width:0}
+nav{display:flex;flex-wrap:wrap;gap:1.3rem;padding-bottom:.6rem}
+nav a{color:#fff;text-decoration:none;border-bottom:2px solid transparent}
+nav a:hover,nav a.active{border-color:var(--red)}
+#menu{display:none;background:none;border:0;color:#fff;font-size:1.6rem}
+footer{background:var(--navy);color:#fff;padding:1.5rem 0}
+footer a{color:#fff;margin-right:1rem}
+
+/* ===== Controls ===== */
+input,select,textarea{font:inherit;padding:.6rem;border:1px solid var(--line);border-radius:4px;background:#fff;width:100%}
+.btn{display:inline-block;background:var(--red);color:#fff;border:2px solid var(--red);border-radius:4px;padding:.5rem 1rem;font:700 1rem Barlow,sans-serif;cursor:pointer;text-decoration:none;transition:transform .2s,filter .2s}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}
+.btn.alt{background:#fff;color:var(--navy);border-color:var(--navy)}
+label{display:block;font-weight:500}
+.err{color:#b4202c;font-size:.9rem;display:block;min-height:1.2em}
+
+/* ===== Hero and vehicle selector ===== */
+.hero{background:var(--navy) repeating-linear-gradient(115deg,transparent 0 46px,#ffffff0a 46px 48px);color:#fff;border-radius:6px;padding:clamp(1.5rem,5vw,4rem);animation:in .6s ease}
+.hero h1{color:#fff;max-width:14ch;margin-top:0}
+.fit{background:#fff;color:var(--navy);border-left:8px solid var(--red);border-radius:4px;padding:1rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:.7rem;align-items:end;margin-top:1.5rem}
+
+/* ===== Grids and cards ===== */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:1.1rem}
+.card{border:1px solid var(--line);border-radius:6px;padding:.8rem;display:flex;flex-direction:column;gap:.35rem;transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 10px 24px #1a3c5e26;border-color:var(--navy)}
+.card h3{margin:.2rem 0;font-size:1.3rem}
+.card img{border-radius:4px}
+.price{font:700 1.5rem 'Barlow Condensed',sans-serif;color:var(--navy)}
+.stars{color:#a85f00}
+.row{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-top:auto}
+.filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:.7rem;background:var(--soft);padding:1rem;border-radius:6px;margin-bottom:1rem}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start}
+.box{background:var(--soft);border-radius:6px;padding:1.2rem;margin-bottom:1rem}
+.line{display:grid;grid-template-columns:90px 1fr auto;gap:1rem;align-items:center;border-bottom:1px solid var(--line);padding:.8rem 0}
+.ok{color:#176b36;font-weight:700} .no{color:#b4202c;font-weight:700}
+
+/* ===== Toast and animation ===== */
+#toast{position:fixed;bottom:1rem;right:1rem;background:var(--navy);color:#fff;border-left:6px solid var(--red);padding:.8rem 1rem;border-radius:4px;opacity:0;pointer-events:none;transition:.3s;z-index:9}
+#toast.show{opacity:1}
+@keyframes in{from{opacity:0;transform:translateY(12px)}}
+
+/* ===== Tablet and mobile ===== */
+@media(max-width:800px){
+  .two{grid-template-columns:1fr}
+  #menu{display:block}
+  nav{display:none;flex-direction:column;gap:.7rem}
+  nav.open{display:flex}
+  .bar{flex-wrap:wrap;justify-content:space-between}
+  #searchForm{order:3;flex-basis:100%}
+  .line{grid-template-columns:64px 1fr}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
